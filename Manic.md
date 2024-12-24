@@ -1,1 +1,0 @@
-[Tutorial Video](https://www.youtube.com/watch?v=Tt3J7dcHcYc)
