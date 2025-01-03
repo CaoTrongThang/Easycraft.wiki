@@ -1,0 +1,1 @@
+Campfires in Easycraft are very powerful and realistic:
