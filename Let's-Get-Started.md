@@ -10,4 +10,4 @@ Wait, so how can we get wood if punching blocks get damaged?, well don't worry, 
 
 
 # Step 2: Craft a crafting table?
-- I mean that's all, now you can start your journey
+- I mean that's all, now you can start your journey ❤️
