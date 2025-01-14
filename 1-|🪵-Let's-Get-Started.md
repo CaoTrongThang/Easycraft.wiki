@@ -1,13 +1,15 @@
-# Step 1: Get Woods / Planks
+# Step 1: Get Wood / Planks
 
-Wait, so how can we get wood if punching blocks get damaged?, well don't worry, we've some ways to get wood:
-- First, holding any item while breaking blocks decreases by 50% damage if the damage is too low, then the damage will be negatived
-- Second, a tree log's "toughness" is based on the blocks above it, if there's no block above it, then the log is way easier to break, so usually we break from the top down
-- And finally, sticks can be crafted to oak planks
+Wait, how can we get wood if punching blocks causes damage? Don't worry! Here are some ways to gather wood effectively:
 
-![stickstoplanks](https://github.com/user-attachments/assets/1f5ee274-33bd-4a73-837a-3879065ccad0)
+- **Holding an item reduces block damage:** When breaking blocks while holding any item, the damage decreases by 50%. If the damage is too low, it will effectively be negated.  
+- **Break logs from the top down:** A tree log's "toughness" depends on the blocks above it. If there are no blocks above, the log becomes much easier to break. Start at the top for quicker results.  
+- **Sticks to planks:** Sticks can be crafted into oak planks if you're short on resources.  
 
+![Sticks to Planks](https://github.com/user-attachments/assets/1f5ee274-33bd-4a73-837a-3879065ccad0)
 
+---
 
-# Step 2: Craft a crafting table?
-- I mean that's all, now you can start your journey ❤️
+# Step 2: Craft a Crafting Table
+
+- That’s it! Once you have your wood and planks, you can craft a crafting table and begin your journey. ❤️
