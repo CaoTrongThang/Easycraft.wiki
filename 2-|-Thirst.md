@@ -1,4 +1,4 @@
-# Let's Talk About Thirst
+# There's a thirst bar, normal right?
 
 **This bar is saying you're healthy**
 
